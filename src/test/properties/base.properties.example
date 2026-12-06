@@ -1,0 +1,8 @@
+# скопируй в base.properties и впиши свои данные, base.properties в гит не уходит
+baseUrl=https://hebrewglot.com/ru
+email=
+password=
+wrongEmail=qa-nobody-7319@example.com
+wrongPassword=WrongPassword123
+# своя почта для регистрации
+registrationEmail=

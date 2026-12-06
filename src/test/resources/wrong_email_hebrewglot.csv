@@ -1,0 +1,6 @@
+wrong-email,Qwerty123
+name@,Qwerty123
+@example.com,Qwerty123
+name@example,Qwerty123
+name example@mail.com,Qwerty123
+name@@example.com,Qwerty123
